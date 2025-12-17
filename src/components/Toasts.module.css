@@ -1,0 +1,23 @@
+.container {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 9999;
+}
+.toast {
+  min-width: 220px;
+  background: rgba(255,255,255,0.98);
+  padding: 10px 12px;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(16,24,40,0.08);
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+.msg { color: #1f2937 }
+.action { color: #2563eb; cursor: pointer; font-weight: 600 }
+.small { font-size: 13px; color: #6b7280 }

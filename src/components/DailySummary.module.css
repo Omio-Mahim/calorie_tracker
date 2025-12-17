@@ -1,0 +1,16 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 8px;
+}
+.totalsRow {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+.macroItem { flex: 1; text-align: center }
+.macroItem strong { display: block; font-size: 18px }
+.label { font-size: 12px; color: #666 }
+.macroItem { background: linear-gradient(90deg, rgba(111,156,255,0.08), rgba(26,163,168,0.04)); padding: 8px; border-radius: 10px }
+

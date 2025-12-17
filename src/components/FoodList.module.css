@@ -1,0 +1,41 @@
+.container {
+  margin-top: 10px;
+}
+.header {
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #123b3b; /* darker for better contrast */
+}
+.mealSection {
+  margin-bottom: 12px;
+}
+.mealTitle {
+  text-transform: capitalize;
+  color: #123b3b; /* darker for contrast */
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.entryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+  margin-bottom: 8px;
+  box-shadow: 0 8px 20px rgba(43,95,100,0.04);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.entryRow:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(43,95,100,0.06) }
+.accent { width: 8px; height: 40px; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.04)}
+.name { font-weight: 600 }
+.meta { color: #374151; font-size: 13px }
+.del {
+  background: transparent;
+  border: 1px solid rgba(209,42,42,0.08);
+  color: #d12a2a;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.empty { color: #777; font-size: 14px }

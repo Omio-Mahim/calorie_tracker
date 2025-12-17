@@ -1,0 +1,38 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #062028; /* darker text */
+}
+.totals {
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+}
+.barBackground {
+  position: relative;
+  width: 100%;
+  height: 16px;
+  background: linear-gradient(90deg,#f0f6f4,#fafcff);
+  border-radius: 99px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.6);
+}
+.bar {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.4s cubic-bezier(.2,.9,.2,1);
+  background: linear-gradient(90deg,#6f9cff,#1aa3a8);
+}
+.barOverlay { position: absolute; pointer-events: none; height: 100%; border-radius: 99px; background: linear-gradient(90deg,#6f9cff66,#1aa3a822); transition: width 0.5s cubic-bezier(.2,.9,.2,1); }
+.pulse { box-shadow: 0 8px 28px rgba(111,156,255,0.18); transform: scaleY(1.03); }
+.state {
+  font-size: 13px;
+  color: #0f172a; /* darker for remaining/exceeded text */
+}
